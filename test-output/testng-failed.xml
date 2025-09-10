@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [BankingAutomationSuite]">
+  <test thread-count="2" parallel="tests" name="LoginTests(failed)">
+    <classes>
+      <class name="test.HomeLoanTest">
+        <methods>
+          <include name="setupReport"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="flushReport"/>
+          <include name="homeloan" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- test.HomeLoanTest -->
+      <class name="test.EMITest">
+        <methods>
+          <include name="setUp"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="flushReport"/>
+          <include name="validateEMICalculation_For12MonthsLoan" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- test.EMITest -->
+      <class name="test.FundTransferTest">
+        <methods>
+          <include name="transferFundsAndValidateBalances" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="setupReport"/>
+          <include name="setUp"/>
+          <include name="flushReport"/>
+        </methods>
+      </class> <!-- test.FundTransferTest -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+</suite> <!-- Failed suite [BankingAutomationSuite] -->

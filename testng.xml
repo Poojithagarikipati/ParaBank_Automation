@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BankingAutomationSuite" parallel="tests" thread-count="2">
+	<test name="LoginTests">
+		<classes>
+			<class name="test.LoginTest" />
+			<class name="test.HomeLoanTest" />
+			<class name="test.EMITest" />
+			<class name="test.FundTransferTest" />			
+		</classes>
+	</test>
+</suite>
